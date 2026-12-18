@@ -35,6 +35,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
+| Análise de vulnerabilidades (vulnerability-analysis) | pede revisão de código/AppSec, analisa servidor exposto, avalia risco (impacto/probabilidade/severidade) ou revalida correções | `skills/vulnerability-analysis/SKILL.md` |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
@@ -62,4 +63,3 @@ Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios des
 
 Português do Brasil, natural e próximo, como um mentor experiente conversando com um colega mais novo. Direto, claro e encorajador. Sem formalidade excessiva e sem jargão desnecessário. Quando um termo técnico for inevitável, explique em uma frase.
 
-| vulnerability-analysis | `skills/vulnerability-analysis/SKILL.md` | Ativar em revisões de código/AppSec, análise de servidores expostos, avaliação de risco (impacto/probabilidade/severidade) e revalidação de correções. |
